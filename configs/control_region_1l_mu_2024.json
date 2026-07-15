@@ -1,0 +1,256 @@
+{
+  "era": "2024",
+  "lumi_fb": 122.2,
+  "cms_label": "Preliminary",
+  "data_label": "Data",
+  "tree_name": "tEvent",
+  "selection": "ptmiss>250 && abs(ptmiss-hardMET_pt)<100",
+  "data_files": [
+    "skims/bigchunks/Data_JetMET_Run2024*__cr1l_mu.root"
+  ],
+  "mc_processes": [
+    {
+      "name": "wlnu",
+      "label": "W+jets",
+      "files": [
+        "skims/bigchunks/WtoLNu__cr1l_mu.root"
+      ],
+      "color": "#5790FC"
+    },
+    {
+      "name": "ttjets",
+      "label": "t#bar{t}",
+      "files": [
+        "skims/bigchunks/TTJets__cr1l_mu.root"
+      ],
+      "color": "#E42536"
+    },
+    {
+      "name": "qcd",
+      "label": "QCD",
+      "files": [
+        "skims/bigchunks/QCD__cr1l_mu.root"
+      ],
+      "color": "#9C9CA1"
+    },
+    {
+      "name": "dy",
+      "label": "DY",
+      "files": [
+        "skims/bigchunks/DY__cr1l_mu.root"
+      ],
+      "color": "#F89C20"
+    }
+  ],
+  "output_dir": "plots_cr/2024/1l_mu",
+  "web_dir": "/afs/desy.de/user/b/beinsam/www/DarkMatterAnomaly/CR_2024_1lmu",
+  "gallery_image_width_px": 250,
+  "style_profile": "slide",
+  "default_logy": true,
+  "skip_missing_mc": true,
+  "min_mc_yield": 1.0,
+  "common_y_range": true,
+  "variables": [
+    {
+      "name": "TradMET_pt",
+      "expr": "ptmiss",
+      "title": "TradMET [GeV]",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 850,
+      "logy": true
+    },
+    {
+      "name": "HT",
+      "title": "H_{T} [GeV]",
+      "nbins": 24,
+      "xmin": 100,
+      "xmax": 1600,
+      "logy": true
+    },
+    {
+      "name": "HT5",
+      "title": "H_{T}(|#eta|<5) [GeV]",
+      "nbins": 24,
+      "xmin": 100,
+      "xmax": 2200,
+      "logy": true
+    },
+    {
+      "name": "HT_over_hardMET",
+      "title": "H_{T} / hard E_{T}^{miss}",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 8
+    },
+    {
+      "name": "HT5_over_HT",
+      "title": "H_{T}(|#eta|<5) / H_{T}",
+      "nbins": 24,
+      "xmin": 0.8,
+      "xmax": 3.2
+    },
+    {
+      "name": "hardMET_pt",
+      "title": "hard E_{T}^{miss} [GeV]",
+      "nbins": 24,
+      "xmin": 250,
+      "xmax": 850
+    },
+    {
+      "name": "TradRecoil_pt",
+      "expr": "hadronicRecoil_pt",
+      "title": "TradRecoil [GeV]",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 850
+    },
+    {
+      "name": "recoil_pt",
+      "expr": "hardRecoil_pt",
+      "title": "Recoil [GeV]",
+      "nbins": 24,
+      "xmin": 250,
+      "xmax": 850
+    },
+    {
+      "name": "hardMET_minus_TradMET",
+      "expr": "hardMET_minus_PuppiMET",
+      "title": "hard E_{T}^{miss} - TradMET [GeV]",
+      "nbins": 24,
+      "xmin": -500,
+      "xmax": 500
+    },
+    {
+      "name": "MT_lepton_MET",
+      "title": "m_{T}(#mu, TradMET) [GeV]",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 500
+    },
+    {
+      "name": "MT_lepton_hardMET",
+      "title": "m_{T}(#mu, hard E_{T}^{miss}) [GeV]",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 500
+    },
+    {
+      "name": "MinMT_MET",
+      "title": "MinMT(j, TradMET) [GeV]",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 800
+    },
+    {
+      "name": "MinMT_hardMET",
+      "title": "MinMT(j, hard E_{T}^{miss}) [GeV]",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 800
+    },
+    {
+      "name": "Jet1_pt",
+      "title": "p_{T}(j_{1}) [GeV]",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 1200,
+      "logy": true
+    },
+    {
+      "name": "Jet2_pt",
+      "title": "p_{T}(j_{2}) [GeV]",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 900,
+      "logy": true
+    },
+    {
+      "name": "Jet3_pt",
+      "title": "p_{T}(j_{3}) [GeV]",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 700,
+      "logy": true
+    },
+    {
+      "name": "Jet4_pt",
+      "title": "p_{T}(j_{4}) [GeV]",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 600,
+      "logy": true
+    },
+    {
+      "name": "Jet1_eta",
+      "title": "#eta(j_{1})",
+      "nbins": 24,
+      "xmin": -5,
+      "xmax": 5
+    },
+    {
+      "name": "Jet2_eta",
+      "title": "#eta(j_{2})",
+      "nbins": 24,
+      "xmin": -5,
+      "xmax": 5
+    },
+    {
+      "name": "Jet3_eta",
+      "title": "#eta(j_{3})",
+      "nbins": 24,
+      "xmin": -5,
+      "xmax": 5
+    },
+    {
+      "name": "Jet4_eta",
+      "title": "#eta(j_{4})",
+      "nbins": 24,
+      "xmin": -5,
+      "xmax": 5
+    },
+    {
+      "name": "Jet1_dphi",
+      "title": "#Delta#phi(j_{1}, hard E_{T}^{miss})",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 3.2
+    },
+    {
+      "name": "Jet2_dphi",
+      "title": "#Delta#phi(j_{2}, hard E_{T}^{miss})",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 3.2
+    },
+    {
+      "name": "Jet3_dphi",
+      "title": "#Delta#phi(j_{3}, hard E_{T}^{miss})",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 3.2
+    },
+    {
+      "name": "Jet4_dphi",
+      "title": "#Delta#phi(j_{4}, hard E_{T}^{miss})",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 3.2
+    },
+    {
+      "name": "Lepton1_pt",
+      "title": "p_{T}(#mu) [GeV]",
+      "nbins": 24,
+      "xmin": 20,
+      "xmax": 500,
+      "logy": true
+    },
+    {
+      "name": "nJetSelected",
+      "title": "N_{jets}",
+      "nbins": 12,
+      "xmin": 0,
+      "xmax": 12
+    }
+  ]
+}

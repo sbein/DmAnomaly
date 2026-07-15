@@ -1,0 +1,199 @@
+{
+  "era": "2024",
+  "cms_label": "Preliminary",
+  "lumi_label": "2024 JetMET 50-file dev sample (13.6 TeV)",
+  "config_dir": "configs",
+  "trigger_family": "met_or_met_no_mu",
+  "apply_trigger": true,
+  "apply_lepton_veto": true,
+  "hardmet_min": 0.0,
+  "ht_min": 100.0,
+  "jet_pt_min": 30.0,
+  "jet_eta_max": 2.5,
+  "step_size": "50 MB",
+  "timeout": 60,
+  "stage_inputs": true,
+  "stage_dir": "/tmp/${USER}/dm_met_filter_stage",
+  "xrdcp_setup": "cmssw",
+  "xrdcp_timeout": 240,
+  "subprocess_file_timeout": 360,
+  "worker_tmp_dir": "tmp_codex/met_filter_failure_workers",
+  "max_failed_files": 5,
+  "runtime_redirector": "",
+  "seed": 260620,
+  "max_files": 50,
+  "source_filelists": [
+    "skims/filelists/JetMET*_Run2024*-PromptReco-v*_NANOAOD__sr0l/job_*.txt"
+  ],
+  "input_filelist": "filelists/met_filter_failures_2024_50files.txt",
+  "ownership_config": "configs/met_filter_failures_2024_order_50files.json",
+  "output_dir": "plots_met_filters/2024/failures_50files",
+  "web_dir": "/afs/desy.de/user/b/beinsam/www/DarkMatterAnomaly/METFilters_2024_50files",
+  "gallery_image_width_px": 250,
+  "default_logy": true,
+  "publish_scripts": [
+    "tools/plot_met_filter_failures.py"
+  ],
+  "variables": [
+    {
+      "name": "hardMET_pt",
+      "title": "hard E_{T}^{miss} [GeV]",
+      "nbins": 48,
+      "xmin": 0,
+      "xmax": 1200
+    },
+    {
+      "name": "TradMET_pt",
+      "title": "TradMET [GeV]",
+      "nbins": 48,
+      "xmin": 0,
+      "xmax": 1200
+    },
+    {
+      "name": "HT",
+      "title": "H_{T} [GeV]",
+      "nbins": 48,
+      "xmin": 100,
+      "xmax": 2200
+    },
+    {
+      "name": "HT5",
+      "title": "H_{T}(|#eta|<5) [GeV]",
+      "nbins": 48,
+      "xmin": 100,
+      "xmax": 2600
+    },
+    {
+      "name": "nJetSelected",
+      "title": "N_{jets}",
+      "nbins": 12,
+      "xmin": 0,
+      "xmax": 12
+    },
+    {
+      "name": "HT_over_hardMET",
+      "title": "H_{T} / hard E_{T}^{miss}",
+      "nbins": 48,
+      "xmin": 0,
+      "xmax": 8
+    },
+    {
+      "name": "HT5_over_HT",
+      "title": "H_{T}(|#eta|<5) / H_{T}",
+      "nbins": 48,
+      "xmin": 0.8,
+      "xmax": 3.2
+    },
+    {
+      "name": "MinMT_hardMET",
+      "title": "MinMT(j, hard E_{T}^{miss}) [GeV]",
+      "nbins": 48,
+      "xmin": 0,
+      "xmax": 1000
+    },
+    {
+      "name": "MinMT_TradMET",
+      "title": "MinMT(j, TradMET) [GeV]",
+      "nbins": 48,
+      "xmin": 0,
+      "xmax": 1000
+    },
+    {
+      "name": "hardMET_minus_TradMET",
+      "title": "hard E_{T}^{miss} - TradMET [GeV]",
+      "nbins": 48,
+      "xmin": -600,
+      "xmax": 600
+    },
+    {
+      "name": "Jet1_pt",
+      "title": "p_{T}(j_{1}) [GeV]",
+      "nbins": 48,
+      "xmin": 0,
+      "xmax": 1400
+    },
+    {
+      "name": "Jet1_eta",
+      "title": "#eta(j_{1})",
+      "nbins": 48,
+      "xmin": -5,
+      "xmax": 5
+    },
+    {
+      "name": "Jet1_dphi",
+      "title": "#Delta#phi(j_{1}, hard E_{T}^{miss})",
+      "nbins": 48,
+      "xmin": 0,
+      "xmax": 3.2
+    },
+    {
+      "name": "Jet2_pt",
+      "title": "p_{T}(j_{2}) [GeV]",
+      "nbins": 48,
+      "xmin": 0,
+      "xmax": 1000
+    },
+    {
+      "name": "Jet2_eta",
+      "title": "#eta(j_{2})",
+      "nbins": 48,
+      "xmin": -5,
+      "xmax": 5
+    },
+    {
+      "name": "Jet2_dphi",
+      "title": "#Delta#phi(j_{2}, hard E_{T}^{miss})",
+      "nbins": 48,
+      "xmin": 0,
+      "xmax": 3.2
+    },
+    {
+      "name": "Jet3_pt",
+      "title": "p_{T}(j_{3}) [GeV]",
+      "nbins": 48,
+      "xmin": 0,
+      "xmax": 800
+    },
+    {
+      "name": "Jet3_eta",
+      "title": "#eta(j_{3})",
+      "nbins": 48,
+      "xmin": -5,
+      "xmax": 5
+    },
+    {
+      "name": "Jet3_dphi",
+      "title": "#Delta#phi(j_{3}, hard E_{T}^{miss})",
+      "nbins": 48,
+      "xmin": 0,
+      "xmax": 3.2
+    },
+    {
+      "name": "Jet4_pt",
+      "title": "p_{T}(j_{4}) [GeV]",
+      "nbins": 48,
+      "xmin": 0,
+      "xmax": 600
+    },
+    {
+      "name": "Jet4_eta",
+      "title": "#eta(j_{4})",
+      "nbins": 48,
+      "xmin": -5,
+      "xmax": 5
+    },
+    {
+      "name": "Jet4_dphi",
+      "title": "#Delta#phi(j_{4}, hard E_{T}^{miss})",
+      "nbins": 48,
+      "xmin": 0,
+      "xmax": 3.2
+    }
+  ],
+  "lumi_fb": 122.2,
+  "full_lumi_fb": 122.2,
+  "estimate_lumi_from_file_fraction": true,
+  "force_logy": true,
+  "normalize_pass_all_to_fail_stack": true,
+  "official_2024_lumi_fb": 122.2
+}

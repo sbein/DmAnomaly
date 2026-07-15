@@ -1,0 +1,55 @@
+{
+  "data_files": "training_samples/bkgproxy_mumu_scored.root",
+  "mc_files": "training_samples/bkgproxy_mumu_mc_scored.root",
+  "tree_name": "tEvent",
+  "plots_dir": "plots_dctr",
+  "models_dir": "models",
+  "epochs": 2000,
+  "batch_size": 2048,
+  "learning_rate": 0.0002,
+  "weight_clip": [
+    0.0,
+    50.0
+  ],
+  "seed": 12345,
+  "calibration_nbins": 20,
+  "features": [
+    "nJetSelected",
+    "Jet2_pt",
+    "Jet3_pt",
+    "ptmiss",
+    "HT",
+    "Jet4_pt",
+    "Jet1_pt",
+    "Jet3_dphi",
+    "Jet2_dphi",
+    "Jet4_eta",
+    "Jet2_eta",
+    "Jet1_dphi",
+    "Jet4_dphi",
+    "Jet3_eta",
+    "Jet1_eta"
+  ],
+  "plot_vars": [
+    "nJetSelected",
+    "Jet2_pt",
+    "Jet3_pt",
+    "ptmiss",
+    "HT",
+    "Jet4_pt",
+    "Jet1_pt",
+    "Jet3_dphi",
+    "Jet2_dphi",
+    "Jet4_eta",
+    "Jet2_eta",
+    "Jet1_dphi",
+    "Jet4_dphi",
+    "Jet3_eta",
+    "Jet1_eta",
+    "anomalyScore"
+  ],
+  "extra_plot_vars": [
+    "dctr_C",
+    "dctr_w"
+  ]
+}

@@ -1,0 +1,61 @@
+# Python / ROOT scratch
+__pycache__/
+*.py[cod]
+*.so
+*.d
+*.pcm
+*.root
+*.log
+*.out
+*.tmp
+*.swp
+.swp
+
+# Analysis products; move these explicitly, do not version them.
+skims/
+skims*/
+plots/
+plots*/
+models/
+training_samples/
+checkPointFastRolesDR_skims/
+_codex_publish_stage/
+logs/
+condor_logs/
+tmp/
+tmp*/
+backupSkims/
+scan_summaries/
+
+# Iteration backups and archaeology snapshots.
+*.codexbak*
+codex_backups_*/
+backupToolsPreCodex/
+old/
+perfect_tools/
+dryRunTools/
+
+# Local/private note and external clones.
+MonojetNote/
+AN-26-099/
+
+# Condor/runtime byproducts.
+*.jdl~
+*.sub~
+*.stderr
+*.stdout
+*.meta.json
+*.cutflow.csv
+HT.png
+
+# One-off local test wrappers superseded by commands.sh/guidescript.sh.
+quicksubskims.sh
+stuff.sh
+testSubmit*.sh
+plot_met_filter_failures.py
+submit_bad_skim_retries.py
+tmp_*
+
+# macOS/editor noise.
+.DS_Store
+._*

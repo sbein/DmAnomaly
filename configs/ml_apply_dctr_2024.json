@@ -1,0 +1,8 @@
+{
+  "model": "models/dctr_best.pt",
+  "inputs": [
+    "training_samples/bkgmodel_znunu_scored.root",
+    "training_samples/bkgproxy_mumu_mc_scored.root"
+  ],
+  "outputs": []
+}

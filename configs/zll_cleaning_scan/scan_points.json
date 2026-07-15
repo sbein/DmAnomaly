@@ -1,0 +1,55 @@
+{
+  "points": [
+    {
+      "dy_jet_dr_kill": 0.4,
+      "dy_jet_lepton_fraction_min": 0.75,
+      "tag": "f075dr040"
+    },
+    {
+      "dy_jet_dr_kill": 0.34,
+      "dy_jet_lepton_fraction_min": 0.93,
+      "tag": "f093dr034"
+    },
+    {
+      "dy_jet_dr_kill": 0.37,
+      "dy_jet_lepton_fraction_min": 0.98,
+      "tag": "f098dr037"
+    },
+    {
+      "dy_jet_dr_kill": 0.33,
+      "dy_jet_lepton_fraction_min": 0.76,
+      "tag": "f076dr033"
+    },
+    {
+      "dy_jet_dr_kill": 0.35,
+      "dy_jet_lepton_fraction_min": 0.57,
+      "tag": "f057dr035"
+    },
+    {
+      "dy_jet_dr_kill": 0.41,
+      "dy_jet_lepton_fraction_min": 0.97,
+      "tag": "f097dr041"
+    },
+    {
+      "dy_jet_dr_kill": 0.44,
+      "dy_jet_lepton_fraction_min": 0.56,
+      "tag": "f056dr044"
+    },
+    {
+      "dy_jet_dr_kill": 0.32,
+      "dy_jet_lepton_fraction_min": 0.51,
+      "tag": "f051dr032"
+    },
+    {
+      "dy_jet_dr_kill": 0.4,
+      "dy_jet_lepton_fraction_min": 0.92,
+      "tag": "f092dr040"
+    },
+    {
+      "dy_jet_dr_kill": 0.45,
+      "dy_jet_lepton_fraction_min": 0.69,
+      "tag": "f069dr045"
+    }
+  ],
+  "seed": 26099
+}

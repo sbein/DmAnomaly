@@ -1,0 +1,111 @@
+{
+  "event_filters": [
+    "Flag_goodVertices",
+    "Flag_globalSuperTightHalo2016Filter",
+    "Flag_HBHENoiseFilter",
+    "Flag_HBHENoiseIsoFilter",
+    "Flag_EcalDeadCellTriggerPrimitiveFilter",
+    "Flag_BadPFMuonFilter",
+    "Flag_BadPFMuonDzFilter",
+    "Flag_ecalBadCalibFilter",
+    "Flag_hfNoisyHitsFilter",
+    "Flag_eeBadScFilter"
+  ],
+  "baseline": {
+    "ptmiss_min": 250.0,
+    "ht_min": 100.0,
+    "pt_min_jet": 30.0,
+    "eta_max_jet": 2.5,
+    "n_leading_jets": 4,
+    "axis": "MHT"
+  },
+  "leptons": {
+    "working_points": {
+      "veto": {
+        "muon": {
+          "pt_min": 20.0,
+          "eta_max": 2.4,
+          "require_loose_id": true,
+          "min_pf_iso_id": 1
+        },
+        "electron": {
+          "pt_min": 20.0,
+          "eta_max": 2.5,
+          "min_cut_based": 2
+        }
+      },
+      "control": {
+        "muon": {
+          "pt_min": 20.0,
+          "eta_max": 2.4,
+          "require_loose_id": true,
+          "require_medium_id": false,
+          "min_pf_iso_id": 4,
+          "mini_iso_switch_pt": 100.0,
+          "min_mini_iso_id": 2,
+          "pf_iso_exempt_pt": 100.0
+        },
+        "electron": {
+          "pt_min": 20.0,
+          "eta_max": 2.5,
+          "min_cut_based": 3
+        }
+      },
+      "dilepton_proxy": {
+        "muon": {
+          "pt_min": 0.0,
+          "eta_max": 999.0,
+          "require_loose_id": true,
+          "require_medium_id": false,
+          "min_pf_iso_id": 0
+        },
+        "electron": {
+          "pt_min": 20.0,
+          "eta_max": 2.5,
+          "min_cut_based": 3
+        }
+      }
+    }
+  },
+  "photons": {
+    "pt_min": 15.0,
+    "min_cut_based": 3
+  },
+  "regions": {
+    "sr0l": {
+      "label": "0L signal-region baseline",
+      "channel": "0l",
+      "selection_wp": "veto",
+      "trigger_family": "met_or_met_no_mu",
+      "required_muons": 0,
+      "required_electrons": 0,
+      "required_veto_leptons": 0,
+      "do_dy_clean": false
+    },
+    "cr1l_mu": {
+      "label": "1L muon control region",
+      "channel": "1l_mu",
+      "selection_wp": "control",
+      "trigger_family": "met_or_met_no_mu",
+      "required_muons": 1,
+      "required_electrons": 0,
+      "required_veto_muons": 1,
+      "required_veto_electrons": 0,
+      "required_veto_leptons": 1,
+      "do_dy_clean": false
+    },
+    "cr2l_mumu": {
+      "label": "2L dimuon cleaned DY control region",
+      "channel": "2l_mumu",
+      "selection_wp": "dilepton_proxy",
+      "trigger_family": "met_or_met_no_mu",
+      "loose_os_dilepton_mass_region": true,
+      "do_dy_clean": true,
+      "dy_lepton": "mu",
+      "dy_jet_dr_kill": 0.4,
+      "dy_jet_lepton_fraction_min": 0.75,
+      "z_mass_window": 20.0,
+      "z_pt_min": 0.0
+    }
+  }
+}

@@ -1,0 +1,3 @@
+root://cmsxrootd.fnal.gov//store/data/Run2024C/JetMET0/NANOAOD/PromptReco-v1/000/380/126/00000/b89bc410-5dae-4ae1-a8d7-7246828269d8.root
+root://cmsxrootd.fnal.gov//store/data/Run2024F/JetMET0/NANOAOD/PromptReco-v1/000/382/654/00000/86074b0d-8ed4-4194-9506-4bbebf4acfa2.root
+root://cmsxrootd.fnal.gov//store/data/Run2024G/JetMET0/NANOAOD/PromptReco-v1/000/383/855/00000/8d4bcb4c-8274-4b22-ba8c-72e57898f7bc.root

@@ -1,0 +1,70 @@
+{
+  "any_filter_fail_events": 289911,
+  "baseline_events": 4215771,
+  "created_at_utc": "2026-06-23T01:46:02.259797+00:00",
+  "filter_counts": [
+    {
+      "inclusive_fail": 0,
+      "label": "HBHE noise",
+      "name": "Flag_HBHENoiseFilter"
+    },
+    {
+      "inclusive_fail": 0,
+      "label": "HBHE iso",
+      "name": "Flag_HBHENoiseIsoFilter"
+    },
+    {
+      "inclusive_fail": 2,
+      "label": "EE bad SC",
+      "name": "Flag_eeBadScFilter"
+    },
+    {
+      "inclusive_fail": 443,
+      "label": "BadPFmu",
+      "name": "Flag_BadPFMuonFilter"
+    },
+    {
+      "inclusive_fail": 727,
+      "label": "BadPFmuDZ",
+      "name": "Flag_BadPFMuonDzFilter"
+    },
+    {
+      "inclusive_fail": 3481,
+      "label": "ECAL calib",
+      "name": "Flag_ecalBadCalibFilter"
+    },
+    {
+      "inclusive_fail": 19589,
+      "label": "ECAL dead",
+      "name": "Flag_EcalDeadCellTriggerPrimitiveFilter"
+    },
+    {
+      "inclusive_fail": 43502,
+      "label": "HF noisy",
+      "name": "Flag_hfNoisyHitsFilter"
+    },
+    {
+      "inclusive_fail": 53009,
+      "label": "Good vtx",
+      "name": "Flag_goodVertices"
+    },
+    {
+      "inclusive_fail": 170767,
+      "label": "Halo2016",
+      "name": "Flag_globalSuperTightHalo2016Filter"
+    }
+  ],
+  "ownership_order": [
+    "Flag_eeBadScFilter",
+    "Flag_BadPFMuonFilter",
+    "Flag_BadPFMuonDzFilter",
+    "Flag_ecalBadCalibFilter",
+    "Flag_EcalDeadCellTriggerPrimitiveFilter",
+    "Flag_hfNoisyHitsFilter",
+    "Flag_goodVertices",
+    "Flag_globalSuperTightHalo2016Filter"
+  ],
+  "priority_rule": "rarest inclusive filter-fail count claims multi-fail events first",
+  "worker_failures": 5,
+  "worker_successes": 197
+}

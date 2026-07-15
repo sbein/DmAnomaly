@@ -1,0 +1,99 @@
+{
+  "dr_max": 0.48,
+  "dr_min": 0.3,
+  "frac_max": 0.82,
+  "frac_min": 0.5,
+  "points": [
+    {
+      "dy_jet_dr_kill": 0.4,
+      "dy_jet_lepton_fraction_min": 0.75,
+      "tag": "f075dr040"
+    },
+    {
+      "dy_jet_dr_kill": 0.43,
+      "dy_jet_lepton_fraction_min": 0.56,
+      "tag": "f056dr043"
+    },
+    {
+      "dy_jet_dr_kill": 0.46,
+      "dy_jet_lepton_fraction_min": 0.75,
+      "tag": "f075dr046"
+    },
+    {
+      "dy_jet_dr_kill": 0.33,
+      "dy_jet_lepton_fraction_min": 0.6,
+      "tag": "f060dr033"
+    },
+    {
+      "dy_jet_dr_kill": 0.35,
+      "dy_jet_lepton_fraction_min": 0.77,
+      "tag": "f077dr035"
+    },
+    {
+      "dy_jet_dr_kill": 0.37,
+      "dy_jet_lepton_fraction_min": 0.71,
+      "tag": "f071dr037"
+    },
+    {
+      "dy_jet_dr_kill": 0.37,
+      "dy_jet_lepton_fraction_min": 0.62,
+      "tag": "f062dr037"
+    },
+    {
+      "dy_jet_dr_kill": 0.44,
+      "dy_jet_lepton_fraction_min": 0.73,
+      "tag": "f073dr044"
+    },
+    {
+      "dy_jet_dr_kill": 0.41,
+      "dy_jet_lepton_fraction_min": 0.64,
+      "tag": "f064dr041"
+    },
+    {
+      "dy_jet_dr_kill": 0.44,
+      "dy_jet_lepton_fraction_min": 0.76,
+      "tag": "f076dr044"
+    },
+    {
+      "dy_jet_dr_kill": 0.33,
+      "dy_jet_lepton_fraction_min": 0.77,
+      "tag": "f077dr033"
+    },
+    {
+      "dy_jet_dr_kill": 0.37,
+      "dy_jet_lepton_fraction_min": 0.6,
+      "tag": "f060dr037"
+    },
+    {
+      "dy_jet_dr_kill": 0.46,
+      "dy_jet_lepton_fraction_min": 0.52,
+      "tag": "f052dr046"
+    },
+    {
+      "dy_jet_dr_kill": 0.39,
+      "dy_jet_lepton_fraction_min": 0.64,
+      "tag": "f064dr039"
+    },
+    {
+      "dy_jet_dr_kill": 0.43,
+      "dy_jet_lepton_fraction_min": 0.75,
+      "tag": "f075dr043"
+    },
+    {
+      "dy_jet_dr_kill": 0.44,
+      "dy_jet_lepton_fraction_min": 0.71,
+      "tag": "f071dr044"
+    },
+    {
+      "dy_jet_dr_kill": 0.44,
+      "dy_jet_lepton_fraction_min": 0.51,
+      "tag": "f051dr044"
+    },
+    {
+      "dy_jet_dr_kill": 0.42,
+      "dy_jet_lepton_fraction_min": 0.78,
+      "tag": "f078dr042"
+    }
+  ],
+  "seed": 26101
+}

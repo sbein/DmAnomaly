@@ -1,0 +1,64 @@
+{
+  "year": "2024",
+  "data": {
+    "jetmet": [
+      "/JetMET0/Run2024C-PromptReco-v1/NANOAOD",
+      "/JetMET1/Run2024C-PromptReco-v1/NANOAOD",
+      "/JetMET0/Run2024D-PromptReco-v1/NANOAOD",
+      "/JetMET1/Run2024D-PromptReco-v1/NANOAOD",
+      "/JetMET0/Run2024E-PromptReco-v2/NANOAOD",
+      "/JetMET1/Run2024E-PromptReco-v2/NANOAOD",
+      "/JetMET0/Run2024F-PromptReco-v1/NANOAOD",
+      "/JetMET1/Run2024F-PromptReco-v1/NANOAOD",
+      "/JetMET0/Run2024G-PromptReco-v1/NANOAOD",
+      "/JetMET1/Run2024G-PromptReco-v1/NANOAOD",
+      "/JetMET0/Run2024H-PromptReco-v1/NANOAOD",
+      "/JetMET1/Run2024H-PromptReco-v1/NANOAOD",
+      "/JetMET0/Run2024I-PromptReco-v2/NANOAOD",
+      "/JetMET1/Run2024I-PromptReco-v2/NANOAOD"
+    ],
+    "egamma_future": [
+      "/EGamma0/Run2024C-PromptReco-v1/NANOAOD",
+      "/EGamma1/Run2024C-PromptReco-v1/NANOAOD"
+    ]
+  },
+  "mc": {
+    "znunu": [
+      "Zto2Nu-2Jets_Bin-2J-PTNuNu-40to100_TuneCP5_13p6TeV_amcatnloFXFX-pythia8",
+      "Zto2Nu-2Jets_Bin-2J-PTNuNu-100to200_TuneCP5_13p6TeV_amcatnloFXFX-pythia8",
+      "Zto2Nu-2Jets_Bin-2J-PTNuNu-200to400_TuneCP5_13p6TeV_amcatnloFXFX-pythia8",
+      "Zto2Nu-2Jets_Bin-2J-PTNuNu-400to600_TuneCP5_13p6TeV_amcatnloFXFX-pythia8",
+      "Zto2Nu-2Jets_Bin-2J-PTNuNu-600_TuneCP5_13p6TeV_amcatnloFXFX-pythia8"
+    ],
+    "wlnu": [
+      "WtoLNu-2Jets_Bin-2J-PTLNu-40to100_TuneCP5_13p6TeV_amcatnloFXFX-pythia8",
+      "WtoLNu-2Jets_Bin-2J-PTLNu-100to200_TuneCP5_13p6TeV_amcatnloFXFX-pythia8",
+      "WtoLNu-2Jets_Bin-2J-PTLNu-200to400_TuneCP5_13p6TeV_amcatnloFXFX-pythia8",
+      "WtoLNu-2Jets_Bin-2J-PTLNu-400to600_TuneCP5_13p6TeV_amcatnloFXFX-pythia8",
+      "WtoLNu-2Jets_Bin-2J-PTLNu-600_TuneCP5_13p6TeV_amcatnloFXFX-pythia8"
+    ],
+    "ttjets": [
+      "TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8",
+      "TTto2L2Nu-3Jets_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+      "TTto4Q-3Jets_TuneCP5_13p6TeV_madgraphMLM-pythia8"
+    ],
+    "dy": [
+      "DYto2L-2Jets_Bin-2J-MLL-50-PTLL-100to200_TuneCP5_13p6TeV_amcatnloFXFX-pythia8",
+      "DYto2L-2Jets_Bin-2J-MLL-50-PTLL-200to400_TuneCP5_13p6TeV_amcatnloFXFX-pythia8",
+      "DYto2L-2Jets_Bin-2J-MLL-50-PTLL-400to600_TuneCP5_13p6TeV_amcatnloFXFX-pythia8",
+      "DYto2L-2Jets_Bin-2J-MLL-50-PTLL-600_TuneCP5_13p6TeV_amcatnloFXFX-pythia8"
+    ],
+    "qcd": [
+      "QCD-4Jets_Bin-HT-70to100_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+      "QCD-4Jets_Bin-HT-100to200_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+      "QCD-4Jets_Bin-HT-200to400_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+      "QCD-4Jets_Bin-HT-400to600_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+      "QCD-4Jets_Bin-HT-600to800_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+      "QCD-4Jets_Bin-HT-800to1000_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+      "QCD-4Jets_Bin-HT-1000to1200_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+      "QCD-4Jets_Bin-HT-1200to1500_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+      "QCD-4Jets_Bin-HT-1500to2000_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+      "QCD-4Jets_Bin-HT-2000_TuneCP5_13p6TeV_madgraphMLM-pythia8"
+    ]
+  }
+}

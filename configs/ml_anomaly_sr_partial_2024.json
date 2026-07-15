@@ -1,0 +1,47 @@
+{
+  "training_dir": "training_samples",
+  "scored_dir": "training_samples",
+  "plots_dir": "plots_anomaly",
+  "tree_name": "tEvent",
+  "inputs": {
+    "data": "data.root",
+    "model": "bkgmodel_znunu.root",
+    "proxy": "bkgproxy_mumu.root",
+    "proxy_mc": "bkgproxy_mumu_mc.root",
+    "crosscheck": "",
+    "crosscheck_mc": ""
+  },
+  "features": [
+    "nJetSelected",
+    "Jet1_pt",
+    "Jet2_pt",
+    "Jet3_pt",
+    "Jet4_pt",
+    "Jet1_eta",
+    "Jet2_eta",
+    "Jet3_eta",
+    "Jet4_eta",
+    "Jet1_dphi",
+    "Jet2_dphi",
+    "Jet3_dphi",
+    "Jet4_dphi",
+    "ptmiss",
+    "HT"
+  ],
+  "candidate_features": [
+    "hardMET_pt",
+    "hadronicRecoil_pt",
+    "min_mT",
+    "min_mT_hardMET",
+    "nPhotonSelected",
+    "Photon1_pt"
+  ],
+  "test_size": 0.5,
+  "random_state": 42,
+  "classifier": {
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "n_estimators": 200,
+    "min_samples_leaf": 50
+  }
+}

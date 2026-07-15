@@ -1,0 +1,49 @@
+{
+  "era": "2024",
+  "lumi_fb": 122.2,
+  "cms_label": "Preliminary",
+  "data_label": "Data",
+  "tree_name": "tEvent",
+  "selection": "1",
+  "data_files": [
+    "skims/bigchunks/Data_JetMET_Run2024*__cr2l_mumu.root"
+  ],
+  "mc_processes": [
+    {
+      "name": "dy",
+      "label": "DY",
+      "files": [
+        "skims/bigchunks/DY__cr2l_mumu.root"
+      ],
+      "color": 418
+    }
+  ],
+  "output_dir": "plots_cr/template",
+  "web_dir": "",
+  "variables": [
+    {
+      "name": "ptmiss",
+      "title": "p_{T}^{miss} [GeV]",
+      "nbins": 24,
+      "xmin": 250,
+      "xmax": 850,
+      "logy": true
+    },
+    {
+      "name": "HT",
+      "title": "H_{T} [GeV]",
+      "nbins": 24,
+      "xmin": 100,
+      "xmax": 1600,
+      "logy": true
+    },
+    {
+      "name": "nJetSelected",
+      "title": "N_{jets}",
+      "nbins": 12,
+      "xmin": 0,
+      "xmax": 12,
+      "logy": false
+    }
+  ]
+}

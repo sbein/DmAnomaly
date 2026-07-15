@@ -1,0 +1,79 @@
+{
+  "era": "2024",
+  "lumi_fb": 122.2,
+  "cms_label": "Simulation",
+  "tree_name": "tEvent",
+  "selection": "1",
+  "mediumchunks_dir": "skims/mediumchunks",
+  "output_dir": "plots_stitching/2024",
+  "web_dir": "/afs/desy.de/user/b/beinsam/www/DarkMatterAnomaly/Stitching_2024",
+  "gallery_image_width_px": 320,
+  "style_profile": "slide",
+  "default_logy": true,
+  "groups": [
+    {
+      "name": "qcd",
+      "label": "QCD HT bins",
+      "regions": ["cr1l_mu"],
+      "patterns": ["QCD-4Jets_Bin-HT-*__{region}.root"],
+      "boundaries": [70, 100, 200, 400, 600, 800, 1000, 1200, 1500, 2000],
+      "variable": {
+        "name": "genHT",
+        "title": "Generator H_{T} [GeV]",
+        "fallbacks": ["genBinVar", "HT"],
+        "nbins": 100,
+        "xmin": 0,
+        "xmax": 2500,
+        "logy": true
+      }
+    },
+    {
+      "name": "znunu",
+      "label": "Z#rightarrow#nu#nu p_{T}(V) bins",
+      "regions": ["sr0l"],
+      "patterns": ["Zto2Nu-2Jets_Bin-2J-PTNuNu-*__{region}.root"],
+      "boundaries": [40, 100, 200, 400, 600],
+      "variable": {
+        "name": "genBosonPt",
+        "title": "Generator p_{T}(Z) [GeV]",
+        "fallbacks": ["genZpt", "genBinVar", "HT"],
+        "nbins": 100,
+        "xmin": 0,
+        "xmax": 1200,
+        "logy": true
+      }
+    },
+    {
+      "name": "wlnu",
+      "label": "W#rightarrowl#nu p_{T}(V) bins",
+      "regions": ["sr0l", "cr1l_mu"],
+      "patterns": ["WtoLNu-2Jets_Bin-2J-PTLNu-*__{region}.root"],
+      "boundaries": [40, 100, 200, 400, 600],
+      "variable": {
+        "name": "genBosonPt",
+        "title": "Generator p_{T}(W) [GeV]",
+        "fallbacks": ["genBinVar", "HT"],
+        "nbins": 100,
+        "xmin": 0,
+        "xmax": 1200,
+        "logy": true
+      }
+    },
+    {
+      "name": "dy",
+      "label": "DY p_{T}(Z) bins",
+      "regions": ["cr2l_mumu", "cr1l_mu"],
+      "patterns": ["DYto2L-2Jets_Bin-2J-MLL-50-PTLL-*__{region}.root"],
+      "boundaries": [40, 100, 200, 400, 600],
+      "variable": {
+        "name": "genBosonPt",
+        "title": "Generator p_{T}(Z) [GeV]",
+        "fallbacks": ["genZpt", "genBinVar", "HT"],
+        "nbins": 100,
+        "xmin": 0,
+        "xmax": 1200,
+        "logy": true
+      }
+    }
+  ]
+}

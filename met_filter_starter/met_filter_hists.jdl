@@ -1,0 +1,13 @@
+universe              = vanilla
+executable            = /eos/cms/store/group/phys_susy/pMSSMScan/DmAnomaly/code/run_condor_job.sh
+arguments             = "$(input_file)" "$(job_index)"
+output                = /eos/cms/store/group/phys_susy/pMSSMScan/DmAnomaly/condor_logs_3p125pct2024/job_$(job_index).out
+error                 = /eos/cms/store/group/phys_susy/pMSSMScan/DmAnomaly/condor_logs_3p125pct2024/job_$(job_index).err
+log                   = /eos/cms/store/group/phys_susy/pMSSMScan/DmAnomaly/condor_logs_3p125pct2024/job_$(job_index).log
+request_cpus          = 1
+request_memory        = 2000
+request_disk          = 2000
++JobFlavour           = "tomorrow"
+should_transfer_files = NO
+
+queue input_file, job_index from /eos/cms/store/group/phys_susy/pMSSMScan/DmAnomaly/code/condor_args_3p125pct2024.txt

@@ -1,0 +1,143 @@
+{
+  "era": "2024",
+  "lumi_fb": 122.2,
+  "cms_label": "Simulation",
+  "tree_name": "tEvent",
+  "selection": "1",
+  "output_dir": "plots_lost_lepton_closure/2024",
+  "web_dir": "/afs/desy.de/user/b/beinsam/www/DarkMatterAnomaly/LLClosure_2024",
+  "gallery_image_width_px": 250,
+  "style_profile": "slide",
+  "default_logy": true,
+  "transfer_factor": {
+    "name": "nJetSelected",
+    "title": "N_{jets}",
+    "edges": [0.5, 1.5, 2.5, 3.5, 4.5, 5.5, 6.5, 7.5, 8.5, 9.5, 12.5]
+  },
+  "processes": [
+    {
+      "name": "wlnu",
+      "label": "W+jets",
+      "color": "#5790FC",
+      "sr_files": ["skims/bigchunks/WtoLNu__sr0l.root"],
+      "cr_files": ["skims/bigchunks/WtoLNu__cr1l_mu.root"]
+    },
+    {
+      "name": "ttjets",
+      "label": "t#bar{t}",
+      "color": "#E42536",
+      "sr_files": ["skims/bigchunks/TTJets__sr0l.root"],
+      "cr_files": ["skims/bigchunks/TTJets__cr1l_mu.root"]
+    }
+  ],
+  "combined_process": {
+    "name": "combined",
+    "label": "W+jets + t#bar{t}",
+    "color": "#964A8B",
+    "components": ["wlnu", "ttjets"]
+  },
+  "variables": [
+    {
+      "name": "TradMET_pt",
+      "expr": "ptmiss",
+      "title": "TradMET [GeV]",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 850
+    },
+    {
+      "name": "hardMET_pt",
+      "title": "hard E_{T}^{miss} [GeV]",
+      "nbins": 24,
+      "xmin": 250,
+      "xmax": 850
+    },
+    {
+      "name": "TradRecoil_pt",
+      "expr": "hadronicRecoil_pt",
+      "title": "TradRecoil [GeV]",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 850
+    },
+    {
+      "name": "recoil_pt",
+      "expr": "hardRecoil_pt",
+      "title": "Recoil [GeV]",
+      "nbins": 24,
+      "xmin": 250,
+      "xmax": 850
+    },
+    {
+      "name": "hardMET_minus_TradMET",
+      "expr": "hardMET_minus_PuppiMET",
+      "title": "hard E_{T}^{miss} - TradMET [GeV]",
+      "nbins": 24,
+      "xmin": -500,
+      "xmax": 500
+    },
+    {
+      "name": "HT",
+      "title": "H_{T} [GeV]",
+      "nbins": 24,
+      "xmin": 100,
+      "xmax": 1600
+    },
+    {
+      "name": "HT5",
+      "title": "H_{T}(|#eta|<5) [GeV]",
+      "nbins": 24,
+      "xmin": 100,
+      "xmax": 2200
+    },
+    {
+      "name": "HT_over_hardMET",
+      "title": "H_{T} / hard E_{T}^{miss}",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 8
+    },
+    {
+      "name": "HT5_over_HT",
+      "title": "H_{T}(|#eta|<5) / H_{T}",
+      "nbins": 24,
+      "xmin": 0.8,
+      "xmax": 3.2
+    },
+    {
+      "name": "nJetSelected",
+      "title": "N_{jets}",
+      "nbins": 12,
+      "xmin": 0,
+      "xmax": 12
+    },
+    {
+      "name": "MinMT_MET",
+      "title": "MinMT(j, TradMET) [GeV]",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 800
+    },
+    {
+      "name": "MinMT_hardMET",
+      "title": "MinMT(j, hard E_{T}^{miss}) [GeV]",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 800
+    },
+    {
+      "name": "Jet1_pt",
+      "title": "p_{T}(j_{1}) [GeV]",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 1200
+    },
+    {
+      "name": "Jet1_dphi",
+      "title": "#Delta#phi(j_{1}, hard E_{T}^{miss})",
+      "nbins": 24,
+      "xmin": 0,
+      "xmax": 3.2
+    }
+  ]
+}

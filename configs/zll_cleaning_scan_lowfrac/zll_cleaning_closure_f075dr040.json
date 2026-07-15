@@ -1,0 +1,255 @@
+{
+  "cms_label": "Simulation",
+  "default_logy": true,
+  "era": "2024",
+  "gallery_image_width_px": 250,
+  "lumi_fb": 122.2,
+  "normalization": {
+    "edges": [
+      250,
+      300,
+      350,
+      400,
+      500,
+      650,
+      850,
+      1200
+    ],
+    "name": "hardMET_pt",
+    "title": "hard E_{T}^{miss} [GeV]"
+  },
+  "output_dir": "plots_zll_cleaning_scan_lowfrac/2024/f075dr040",
+  "proxy": {
+    "color": "#F89C20",
+    "files": [
+      "skims_zllscan_lowfrac/f075dr040/bigchunks/DY__cr2l_mumu.root"
+    ],
+    "label": "Cleaned DY#rightarrow#mu#mu",
+    "legend_label": "Cleaned DY f_{#mu/j}>0.75, #DeltaR<0.40",
+    "name": "dy_clean"
+  },
+  "proxy_legend_text_size": 0.052,
+  "publish_scripts": [
+    "tools/plot_zll_cleaning_closure.py",
+    "tools/run_zll_cleaning_scan.py"
+  ],
+  "ratio_max": 1.2,
+  "ratio_min": 0.8,
+  "scan_point": {
+    "dy_jet_dr_kill": 0.4,
+    "dy_jet_lepton_fraction_min": 0.75,
+    "tag": "f075dr040"
+  },
+  "selection": "1",
+  "style_profile": "slide",
+  "target": {
+    "color": "#5790FC",
+    "files": [
+      "skims/bigchunks/Zto2Nu__sr0l.root"
+    ],
+    "label": "Z#rightarrow#nu#nu",
+    "name": "znunu"
+  },
+  "tree_name": "tEvent",
+  "variables": [
+    {
+      "name": "hardMET_pt",
+      "nbins": 24,
+      "title": "hard E_{T}^{miss} [GeV]",
+      "xmax": 850,
+      "xmin": 250
+    },
+    {
+      "expr": "TradMET_pt",
+      "fallback_exprs": [
+        "ptmiss"
+      ],
+      "name": "TradMET_pt",
+      "nbins": 24,
+      "title": "TradMET [GeV]",
+      "xmax": 850,
+      "xmin": 250
+    },
+    {
+      "expr": "recoil_pt",
+      "fallback_exprs": [
+        "hardRecoil_pt"
+      ],
+      "name": "recoil_pt",
+      "nbins": 24,
+      "title": "Recoil [GeV]",
+      "xmax": 850,
+      "xmin": 250
+    },
+    {
+      "expr": "TradRecoil_pt",
+      "fallback_exprs": [
+        "hadronicRecoil_pt"
+      ],
+      "name": "TradRecoil_pt",
+      "nbins": 24,
+      "title": "TradRecoil [GeV]",
+      "xmax": 850,
+      "xmin": 250
+    },
+    {
+      "name": "HT",
+      "nbins": 24,
+      "title": "H_{T} [GeV]",
+      "xmax": 1600,
+      "xmin": 100
+    },
+    {
+      "name": "HT5",
+      "nbins": 24,
+      "title": "H_{T}(|#eta|<5) [GeV]",
+      "xmax": 2200,
+      "xmin": 100
+    },
+    {
+      "name": "HT_over_hardMET",
+      "nbins": 24,
+      "title": "H_{T} / hard E_{T}^{miss}",
+      "xmax": 8,
+      "xmin": 0
+    },
+    {
+      "name": "HT5_over_HT",
+      "nbins": 24,
+      "title": "H_{T}(|#eta|<5) / H_{T}",
+      "xmax": 3.2,
+      "xmin": 0.8
+    },
+    {
+      "expr": "hardMET_minus_TradMET",
+      "fallback_exprs": [
+        "hardMET_minus_PuppiMET"
+      ],
+      "name": "hardMET_minus_TradMET",
+      "nbins": 24,
+      "title": "hard E_{T}^{miss} - TradMET [GeV]",
+      "xmax": 500,
+      "xmin": -500
+    },
+    {
+      "name": "nJetSelected",
+      "nbins": 12,
+      "title": "N_{jets}",
+      "xmax": 12,
+      "xmin": 0
+    },
+    {
+      "name": "MinMT_MET",
+      "nbins": 24,
+      "title": "MinMT(j, TradMET) [GeV]",
+      "xmax": 800,
+      "xmin": 0
+    },
+    {
+      "name": "MinMT_hardMET",
+      "nbins": 24,
+      "title": "MinMT(j, hard E_{T}^{miss}) [GeV]",
+      "xmax": 800,
+      "xmin": 0
+    },
+    {
+      "name": "MinMT_rawJets_MET",
+      "nbins": 24,
+      "title": "Raw-jet MinMT(j, TradMET) [GeV]",
+      "xmax": 800,
+      "xmin": 0
+    },
+    {
+      "name": "MinMT_rawJets_hardMET",
+      "nbins": 24,
+      "title": "Raw-jet MinMT(j, hard E_{T}^{miss}) [GeV]",
+      "xmax": 800,
+      "xmin": 0
+    },
+    {
+      "name": "Jet1_pt",
+      "nbins": 24,
+      "title": "p_{T}(j_{1}) [GeV]",
+      "xmax": 1200,
+      "xmin": 0
+    },
+    {
+      "name": "Jet2_pt",
+      "nbins": 24,
+      "title": "p_{T}(j_{2}) [GeV]",
+      "xmax": 900,
+      "xmin": 0
+    },
+    {
+      "name": "Jet3_pt",
+      "nbins": 24,
+      "title": "p_{T}(j_{3}) [GeV]",
+      "xmax": 700,
+      "xmin": 0
+    },
+    {
+      "name": "Jet4_pt",
+      "nbins": 24,
+      "title": "p_{T}(j_{4}) [GeV]",
+      "xmax": 600,
+      "xmin": 0
+    },
+    {
+      "name": "Jet1_eta",
+      "nbins": 24,
+      "title": "#eta(j_{1})",
+      "xmax": 5,
+      "xmin": -5
+    },
+    {
+      "name": "Jet2_eta",
+      "nbins": 24,
+      "title": "#eta(j_{2})",
+      "xmax": 5,
+      "xmin": -5
+    },
+    {
+      "name": "Jet3_eta",
+      "nbins": 24,
+      "title": "#eta(j_{3})",
+      "xmax": 5,
+      "xmin": -5
+    },
+    {
+      "name": "Jet4_eta",
+      "nbins": 24,
+      "title": "#eta(j_{4})",
+      "xmax": 5,
+      "xmin": -5
+    },
+    {
+      "name": "Jet1_dphi",
+      "nbins": 24,
+      "title": "#Delta#phi(j_{1}, hard E_{T}^{miss})",
+      "xmax": 3.2,
+      "xmin": 0
+    },
+    {
+      "name": "Jet2_dphi",
+      "nbins": 24,
+      "title": "#Delta#phi(j_{2}, hard E_{T}^{miss})",
+      "xmax": 3.2,
+      "xmin": 0
+    },
+    {
+      "name": "Jet3_dphi",
+      "nbins": 24,
+      "title": "#Delta#phi(j_{3}, hard E_{T}^{miss})",
+      "xmax": 3.2,
+      "xmin": 0
+    },
+    {
+      "name": "Jet4_dphi",
+      "nbins": 24,
+      "title": "#Delta#phi(j_{4}, hard E_{T}^{miss})",
+      "xmax": 3.2,
+      "xmin": 0
+    }
+  ],
+  "web_dir": "/afs/desy.de/user/b/beinsam/www/DarkMatterAnomaly/ZllCleanScan_2024_lowfrac/f075dr040"
+}

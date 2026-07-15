@@ -1,0 +1,40 @@
+{
+  "year": "2024",
+  "energy_tev": 13.6,
+  "total_lumi_fb": 122.2,
+  "default_golden_json": "certification/Cert_Collisions2024_Golden.json",
+  "eras": {
+    "Run2024B": {
+      "lumi_fb": 0.13,
+      "golden_json": "certification/Cert_Collisions2024_Golden.json"
+    },
+    "Run2024C": {
+      "lumi_fb": 7.25,
+      "golden_json": "certification/Cert_Collisions2024_Golden.json"
+    },
+    "Run2024D": {
+      "lumi_fb": 7.94,
+      "golden_json": "certification/Cert_Collisions2024_Golden.json"
+    },
+    "Run2024E": {
+      "lumi_fb": 11.3,
+      "golden_json": "certification/Cert_Collisions2024_Golden.json"
+    },
+    "Run2024F": {
+      "lumi_fb": 27.75,
+      "golden_json": "certification/Cert_Collisions2024_Golden.json"
+    },
+    "Run2024G": {
+      "lumi_fb": 37.73,
+      "golden_json": "certification/Cert_Collisions2024_Golden.json"
+    },
+    "Run2024H": {
+      "lumi_fb": 5.44,
+      "golden_json": "certification/Cert_Collisions2024_Golden.json"
+    },
+    "Run2024I": {
+      "lumi_fb": 11.42,
+      "golden_json": "certification/Cert_Collisions2024_Golden.json"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "families": {
+    "met": {
+      "description": "Primary PF MET plus PF MHT family, excluding NoMu variants.",
+      "exact_names": [
+        "HLT_PFMET120_PFMHT120_IDTight",
+        "HLT_PFMET120_PFMHT120_IDTight_PFHT60",
+        "HLT_PFMET130_PFMHT130_IDTight",
+        "HLT_PFMET140_PFMHT140_IDTight"
+      ],
+      "regex": [
+        "HLT_PFMET\\d+_PFMHT\\d+.*"
+      ]
+    },
+    "met_no_mu": {
+      "description": "NoMu MET family for muon control studies.",
+      "exact_names": [
+        "HLT_PFMETNoMu110_PFMHTNoMu110_IDTight_FilterHF",
+        "HLT_PFMETNoMu120_PFMHTNoMu120_IDTight",
+        "HLT_PFMETNoMu120_PFMHTNoMu120_IDTight_FilterHF",
+        "HLT_PFMETNoMu120_PFMHTNoMu120_IDTight_PFHT60",
+        "HLT_PFMETNoMu130_PFMHTNoMu130_IDTight",
+        "HLT_PFMETNoMu130_PFMHTNoMu130_IDTight_FilterHF",
+        "HLT_PFMETNoMu140_PFMHTNoMu140_IDTight",
+        "HLT_PFMETNoMu140_PFMHTNoMu140_IDTight_FilterHF"
+      ],
+      "regex": [
+        "HLT_PFMETNoMu\\d+_PFMHTNoMu\\d+.*"
+      ]
+    },
+    "met_or_met_no_mu": {
+      "description": "Analysis trigger OR: primary PF MET/PFMHT paths plus NoMu variants used for the current SR and control-region skims.",
+      "exact_names": [
+        "HLT_PFMET120_PFMHT120_IDTight",
+        "HLT_PFMET120_PFMHT120_IDTight_PFHT60",
+        "HLT_PFMET130_PFMHT130_IDTight",
+        "HLT_PFMET140_PFMHT140_IDTight",
+        "HLT_PFMETNoMu110_PFMHTNoMu110_IDTight_FilterHF",
+        "HLT_PFMETNoMu120_PFMHTNoMu120_IDTight",
+        "HLT_PFMETNoMu120_PFMHTNoMu120_IDTight_FilterHF",
+        "HLT_PFMETNoMu120_PFMHTNoMu120_IDTight_PFHT60",
+        "HLT_PFMETNoMu130_PFMHTNoMu130_IDTight",
+        "HLT_PFMETNoMu130_PFMHTNoMu130_IDTight_FilterHF",
+        "HLT_PFMETNoMu140_PFMHTNoMu140_IDTight",
+        "HLT_PFMETNoMu140_PFMHTNoMu140_IDTight_FilterHF"
+      ],
+      "regex": [
+        "HLT_PFMET\\d+_PFMHT\\d+.*",
+        "HLT_PFMETNoMu\\d+_PFMHTNoMu\\d+.*"
+      ]
+    },
+    "muon_control": {
+      "description": "Single-muon control-trigger family for bookkeeping and future studies.",
+      "regex": [
+        "HLT_IsoMu\\d+.*",
+        "HLT_Mu\\d+.*"
+      ]
+    },
+    "electron_control": {
+      "description": "Single/double-electron trigger family for future ee control regions.",
+      "regex": [
+        "HLT_Ele(3[0-9]|4[0-9]|5[0-9])_WPTight_Gsf.*",
+        "HLT_Ele(1[0-9]{2})_.*",
+        "HLT_DoubleEle.*",
+        "HLT_Ele23_Ele12.*",
+        "HLT_Ele(2[0-9])_Ele(1[0-9]).*"
+      ]
+    }
+  }
+}
